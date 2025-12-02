@@ -1,0 +1,7 @@
+body{font-family: Arial, sans-serif;background:#f6f8fb;color:#222}
+.container{max-width:720px;margin:40px auto;padding:24px;background:#fff;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,0.05)}
+textarea{width:96%;height:100px;padding:12px;font-size:16px;border:1px solid #ddd;border-radius:6px}
+button{margin-top:10px;padding:10px 16px;border-radius:6px;border:none;background:#0077ff;color:#fff;font-weight:600;cursor:pointer}
+#result{margin-top:12px;padding:10px;border-radius:6px}
+#history{margin-top:10px}
+.history-item{border-bottom:1px solid #eee;padding:8px 0}

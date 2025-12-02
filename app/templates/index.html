@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Spam Detector</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Spam Detection</h1>
+    <textarea id="message" placeholder="Enter text message here..."></textarea>
+    <button id="checkBtn">Check Spam</button>
+    <button id="clearBtn">Clear History</button>
+
+    <div id="result"></div>
+
+    <h2>Recent Predictions</h2>
+    <div id="history"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
